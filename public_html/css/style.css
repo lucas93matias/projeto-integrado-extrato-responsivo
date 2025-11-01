@@ -1,0 +1,14 @@
+/*
+ * REQUISITO: Destaque transações acima de R$ 5.000
+ * Esta classe 'transacao-alta' será adicionada pelo JavaScript
+ * em qualquer transação que se encaixe na regra.
+ */
+.transacao-alta {
+    background-color: #fff3cd; /* Um amarelo-claro de "alerta" */
+    border-left: 5px solid #ffc107; /* Uma borda de destaque */
+}
+
+/* Um pequeno ajuste para o texto de "entrada" (PIX) não ficar vermelho */
+.text-success {
+    color: #198754 !important;
+}
